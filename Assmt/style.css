@@ -1,0 +1,55 @@
+:root {
+  --primary: #0d6efd; 
+  --bg-soft: #f8f9fa;
+  --text-muted: #6c757d;
+}
+
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: #344054;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--primary);
+}
+
+
+.hero {
+  min-height: 70vh;
+  background-image: linear-gradient(rgba(13,110,253,.65), rgba(13,110,253,.65)),
+    url('./Images/poster.jfif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.card-title {
+  color: #0b5ed7;
+  font-weight: 700;
+}
+.card-text {
+  color: var(--text-muted);
+}
+
+
+footer .fa-brands {
+  transition: transform .15s ease, color .15s ease;
+}
+footer .fa-brands:hover {
+  transform: translateY(-2px);
+  color: var(--primary);
+}
+
+
+.form-control:focus {
+  box-shadow: 0 0 0 .2rem rgba(13,110,253,.25);
+  border-color: var(--primary);
+}
+
+
+@media (max-width: 576px) {
+  .hero {
+    min-height: 60vh;
+  }
+}
